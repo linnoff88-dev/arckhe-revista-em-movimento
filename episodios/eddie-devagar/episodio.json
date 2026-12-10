@@ -1,0 +1,46 @@
+{
+  "titulo": "O pistoleiro mais lento do Oeste",
+  "edicao": "01",
+  "cor": "#A63828",
+  "cenas": [
+    {
+      "arte": "01.jpg",
+      "voz": "01.wav",
+      "segundos": 5.0,
+      "texto": "O pistoleiro mais temido do Oeste tinha fama de lento."
+    },
+    {
+      "arte": "02.jpg",
+      "voz": "02.wav",
+      "segundos": 5.5,
+      "texto": "Ao meio-dia, Eddie Devagar espera e dá a vez ao rival.",
+      "balao": "Depois de você.",
+      "balao_lado": "direita",
+      "balao_y": 0.46
+    },
+    {
+      "arte": "03.jpg",
+      "voz": "03.wav",
+      "segundos": 4.8,
+      "texto": "O rival foi parar de cara na poeira."
+    },
+    {
+      "arte": "04.jpg",
+      "voz": "04.wav",
+      "segundos": 6.5,
+      "texto": "Vinham de longe desafiar Eddie. Até um garçom com duas canecas corria mais que ele."
+    },
+    {
+      "arte": "05.jpg",
+      "voz": "05.wav",
+      "segundos": 7.4,
+      "texto": "Já pegou um celular no ar? Quando você percebe que ele caiu, a mão já chegou."
+    },
+    {
+      "arte": "06.jpg",
+      "voz": "06.wav",
+      "segundos": 7.0,
+      "texto": "Eddie fazia igual. O outro ainda pensava. Eddie já tinha reagido."
+    }
+  ]
+}

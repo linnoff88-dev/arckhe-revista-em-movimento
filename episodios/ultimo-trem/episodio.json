@@ -1,0 +1,43 @@
+{
+  "titulo": "O último trem de Santa Poeira",
+  "edicao": "02",
+  "cor": "#283656",
+  "cenas": [
+    {
+      "arte": "01.jpg",
+      "voz": "01.wav",
+      "segundos": 5.7,
+      "texto": "O relógio da estação parou. O último trem da noite, não."
+    },
+    {
+      "arte": "02.jpg",
+      "voz": "02.wav",
+      "segundos": 6.3,
+      "texto": "Rosa ouviu o apito. Sem o sinal da estação, o trem passaria direto."
+    },
+    {
+      "arte": "03.jpg",
+      "voz": "03.wav",
+      "segundos": 6.0,
+      "texto": "Do outro lado da rua, uma menina ainda esperava o pai."
+    },
+    {
+      "arte": "04.jpg",
+      "voz": "04.wav",
+      "segundos": 5.0,
+      "texto": "Rosa pegou o lampião e correu para a plataforma."
+    },
+    {
+      "arte": "05.jpg",
+      "voz": "05.wav",
+      "segundos": 6.0,
+      "texto": "O maquinista viu a chama. Os freios cantaram no escuro."
+    },
+    {
+      "arte": "06.jpg",
+      "voz": "06.wav",
+      "segundos": 6.4,
+      "texto": "Finalmente, pai e filha se abraçaram."
+    }
+  ]
+}
