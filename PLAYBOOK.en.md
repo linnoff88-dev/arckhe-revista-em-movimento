@@ -25,7 +25,7 @@ The example was put together on Linux with Python 3.12, Pillow 10.2, and FFmpeg 
 ⚙️ Start in an empty folder with Git, Python, and FFmpeg installed.
 
 ```bash
-git clone https://github.com/inematds/revista-em-movimento.git
+git clone https://github.com/linnoff88-dev/arckhe-revista-em-movimento.git
 cd revista-em-movimento
 python3 -m venv .venv
 . .venv/bin/activate

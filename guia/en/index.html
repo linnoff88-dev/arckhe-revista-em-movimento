@@ -1,16 +1,17 @@
 <!doctype html>
 <html lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Comics in Motion · INEMA.CLUB</title>
-<meta name="description" content="Comics in Motion is a free INEMA kit for turning a story into a narrated vertical short with the look of a comic book. You provide the illustrations and voiceover, and the program animates the camera framing, assembles the captions, and exports the video. The two finished episodes show how the same program can tell different stories.">
+<title>Comics in Motion · ARCKHÉ AI</title>
+<meta name="description" content="Comics in Motion is a free ARCKHÉ AI kit for turning a story into a narrated vertical short with the look of a comic book. You provide the illustrations and voiceover, and the program animates the camera framing, assembles the captions, and exports the video. The two finished episodes show how the same program can tell different stories.">
 <meta property="og:title" content="Comics in Motion">
-<meta property="og:image" content="https://inematds.github.io/revista-em-movimento/guia/assets/banner-en.jpg">
-<link rel="canonical" href="https://inematds.github.io/revista-em-movimento/guia/en/">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/revista-em-movimento/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/revista-em-movimento/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/revista-em-movimento/guia/es/">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-revista-em-movimento/guia/assets/../capa/capa.png">
+<link rel="canonical" href="https://linnoff88-dev.github.io/arckhe-revista-em-movimento/guia/en/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-revista-em-movimento/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-revista-em-movimento/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-revista-em-movimento/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
@@ -18,18 +19,18 @@
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
     --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
-    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
-    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    --fill:#6C67BD; --tinta:#0a0a14; --amb-t:#6C67BD; --amb:#6C67BD;
+    --link:#6C67BD; --foco:#6C67BD; --dica:#16161e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#6C67BD;
     color-scheme:dark;
   }
   body.light{
     --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --amb-t:#1a1a22; --amb:#6C67BD; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309; --azul:#0b63c4;
     --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
     color-scheme:light;
   }
@@ -40,7 +41,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
@@ -54,7 +55,7 @@
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
   .marca .logo{color:var(--amb-t)}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
   .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
   .lang{display:inline-flex;gap:2px}
@@ -67,11 +68,11 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
   .cta{display:flex;flex-wrap:wrap;gap:12px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -240,7 +241,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -297,22 +298,22 @@
 <body>
 <div class="topo"><div class="wrap">
   <span class="marca"><a class="logo" href="#top">🎞️ Comics in Motion</a><span class="sep" aria-hidden="true">|</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a><span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a></span>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-revista-em-movimento" target="_blank" rel="noopener">ARCKHÉ AI</a><span class="sep" aria-hidden="true">-</span>
+    <a class="pro" href="https://arckhe.pro" target="_blank" rel="noopener">PRO</a></span>
   <nav class="menu"><a href="#video">Watch the shorts</a><a href="#passos">How it works</a><a href="#comecar">Open the kit</a></nav>
   <span class="lang"><a href="../">PT</a> <a href="../en/" class="on" aria-current="page">EN</a> <a href="../es/">ES</a></span>
 </div></div>
 <header class="hero" id="top"><div class="wrap">
   <div class="h-top"><h1><span class="marcao"><span class="nm">Comics in Motion</span></span><span class="manchete"><span class="l">You already have the story.</span> <span class="l">Draw it in panels.</span> <span class="l"><em>Bring your comic to life.</em></span></span></h1>
   <p class="lead">Bring your comics to life. Watch two narrated shorts, then use the kit to make your own.</p></div>
-  <figure class="f2"><img src="../assets/banner-en.jpg" alt="Comics in Motion" width="1400" height="788"></figure>
+  <figure class="f2"><img src="../assets/../capa/capa.png" alt="Comics in Motion" width="1400" height="788"></figure>
   <div class="h-bot"><div class="cta"><a class="btn" href="#video">Watch the shorts</a>
   <a class="btn ghost" href="#comecar">Open the kit</a></div></div>
   <figure class="f1"><img src="../assets/hero.jpg" alt="" width="1120" height="700"></figure>
 </div></header>
 <main>
 <section id="resumo"><div class="wrap"><div class="col">
-  <p>Comics in Motion is a free INEMA kit for turning a story into a narrated vertical short with the look of a comic book. You provide the illustrations and voiceover, and the program animates the camera framing, assembles the captions, and exports the video. The two finished episodes show how the same program can tell different stories.</p>
+  <p>Comics in Motion is a free ARCKHÉ AI kit for turning a story into a narrated vertical short with the look of a comic book. You provide the illustrations and voiceover, and the program animates the camera framing, assembles the captions, and exports the video. The two finished episodes show how the same program can tell different stories.</p>
 </div></div></section>
 <section id="video"><div class="wrap">
   <h2>Watch both shorts</h2><p>The shorts have Portuguese audio and captions.</p>
@@ -326,7 +327,7 @@
 <article class="pub"><h3>You write short stories</h3><p>Break a story into actions that fit on a phone screen.</p></article>
 <article class="pub"><h3>You create videos</h3><p>Reuse the edit and swap in a new story, images, and voiceover.</p></article></div></div></section>
 <section id="passos"><div class="wrap">
-  <figure class="largo topo-sec"><img src="../assets/banner-grade-en.jpg" alt="From story to short" width="1400" height="788" loading="lazy"></figure>
+  <figure class="largo topo-sec"><img src="../assets/../capa/capa.png" alt="From story to short" width="1400" height="788" loading="lazy"></figure>
   <h2>From story to short</h2><div class="passos"><article class="passo"><header><span class="n">1</span><h3>Break down the story</h3></header><p>Decide what changes in each panel. Open with a conflict and save the resolution for the end.</p></article>
 <article class="passo"><header><span class="n">2</span><h3>Prepare the artwork and voiceover</h3></header><p>Prepare one image per panel and record the line that goes with the action.</p></article>
 <article class="passo"><header><span class="n">3</span><h3>Assemble and review</h3></header><p>The program moves the camera closer, syncs the narration, and exports the video file. Watch it to see whether each cut makes the story easier to follow.</p></article></div>
@@ -338,22 +339,22 @@
 <article class="bloco"><h3>Give viewers time to read</h3><p>Save the speech bubbles for short lines of dialogue. The narrator’s text appears in the margin and follows the voiceover.</p></article></div></div></section>
 <section id="precisa"><div class="wrap"><h2>What you need</h2><p>You only need a browser to watch. To make your own short, use a computer with Python, Pillow (to compose the images), and FFmpeg (to export the video). The kit was tested on Linux and runs locally.</p></div></section>
 <section id="comecar"><div class="wrap"><div class="col"><h2>Start with a finished episode</h2>
-  <p>Download the ZIP from <a href="https://github.com/inematds/revista-em-movimento">GitHub</a> under Code → Download ZIP. Extract it and open the revista-em-movimento folder in Codex.</p>
+  <p>Download the ZIP from <a href="https://github.com/linnoff88-dev/arckhe-revista-em-movimento">GitHub</a> under Code → Download ZIP. Extract it and open the revista-em-movimento folder in Codex.</p>
   <div class="pedido"><pre id="pedidoTxt" tabindex="0">Open the Comics in Motion kit and use GPT-6.2 Astra in Codex. Read the README, render one of the episodes, and use it as a template for this story: [your idea]. First, show the panel sequence with one sentence per panel and say what the camera should focus on. Then use my images and narration to put together the MP4.</pre>
   <button class="btn ghost" id="copiar" type="button"><span id="copiarTxt">Copy prompt</span></button>
   <span id="aviso" role="status"></span></div>
-  <div class="tresv"><a href="../../README.en.md">Open the kit</a>
-  <a href="../../PLAYBOOK.en.md">Build from scratch</a></div>
+  <div class="tresv"><a href="https://github.com/linnoff88-dev/arckhe-revista-em-movimento/blob/main/README.en.md" target="_blank" rel="noopener">Open the kit</a>
+  <a href="https://github.com/linnoff88-dev/arckhe-revista-em-movimento/blob/main/PLAYBOOK.en.md" target="_blank" rel="noopener">Build from scratch</a></div>
 </div></div></section>
 <section id="perguntas"><div class="wrap"><div class="col"><h2>Questions before you start</h2>
   <div class="faq"><details><summary>Can I use my own voice?</summary><p>Yes. Put each scene’s recording alongside its image and reference both files in the episode.</p></details>
 <details><summary>Does Astra draw the video on its own?</summary><p>Astra helps write the sequence and wrote the code that assembles the video. You supply the illustrations and recordings as files. Rendering runs on your computer.</p></details></div></div></div></section>
-<section class="fecho"><div class="wrap"><h2>Which of your stories would make an animated comic?</h2><p>Free at inema.club, right in your browser.</p>
+<section class="fecho"><div class="wrap"><h2>Which of your stories would make an animated comic?</h2><p>Free at https://linnoff88-dev.github.io/arckhe-revista-em-movimento, right in your browser.</p>
   <div class="cta"><a class="btn" href="#video">Watch the shorts</a></div>
 </div></section>
 </main>
-<footer><div class="wrap"><nav><span>Comics in Motion</span><a class="inema" href="https://inema.club">INEMA.CLUB</a>
-  <a href="https://github.com/inematds/revista-em-movimento">GitHub</a></nav>
+<footer><div class="wrap"><nav><span>Comics in Motion</span><a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-revista-em-movimento">ARCKHÉ AI</a>
+  <a href="https://github.com/linnoff88-dev/arckhe-revista-em-movimento">GitHub</a></nav>
   <button class="tema" id="tema" type="button">Light theme</button>
 </div></footer>
 <script>

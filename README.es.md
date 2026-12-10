@@ -1,17 +1,17 @@
 # Revista em Movimento
 
-![Revista em Movimento](guia/assets/banner.jpg)
+![Revista em Movimento](capa/capa.png)
 
 [Português](README.md) · [English](README.en.md) · [Español](README.es.md) · [Guía y cortos](guia/es/index.html) · [Manual práctico](PLAYBOOK.es.md)
 
 ## Qué es
 
-Revista em Movimento es un kit gratuito de INEMA para convertir una historia en un corto vertical narrado con estética de cómic. Tú aportas las ilustraciones y las grabaciones de voz, y el programa anima el encuadre, genera los subtítulos y exporta el vídeo. Los dos episodios terminados muestran cómo el mismo programa sirve para contar historias distintas.
+Revista em Movimento es un kit gratuito de ARCKHÉ AI para convertir una historia en un corto vertical narrado con estética de cómic. Tú aportas las ilustraciones y las grabaciones de voz, y el programa anima el encuadre, genera los subtítulos y exporta el vídeo. Los dos episodios terminados muestran cómo el mismo programa sirve para contar historias distintas.
 
 - [El pistolero más lento del Oeste](guia/assets/eddie-devagar-v2.mp4) — Eddie Devagar se enfrenta a un duelo al mediodía.
 - [El último tren de Santa Poeira](guia/assets/ultimo-trem-v2.mp4) — Rosa tiene que llamar la atención del maquinista antes de que el tren pase de largo.
 
-GPT‑6.2 Astra escribió el motor de montaje en Codex. Los ejemplos usan ilustraciones de Codex ImageGen y narración generada localmente con inemavox. Puedes renderizarlos con los archivos incluidos en el kit.
+GPT‑6.2 Astra escribió el motor de montaje en Codex. Los ejemplos usan ilustraciones de Codex ImageGen y narración generada localmente con arckhevox. Puedes renderizarlos con los archivos incluidos en el kit.
 
 ## El proceso de principio a fin
 

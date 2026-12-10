@@ -1,17 +1,17 @@
 # Revista em Movimento
 
-![Revista em Movimento](guia/assets/banner.jpg)
+![Revista em Movimento](capa/capa.png)
 
 [Português](README.md) · [English](README.en.md) · [Español](README.es.md) · [Guide and short films](guia/en/index.html) · [Playbook](PLAYBOOK.en.md)
 
 ## What it is
 
-Revista em Movimento is a free INEMA kit for turning a story into a narrated vertical short with a comic-book look. You provide the illustrations and voice recordings, and the program animates the framing, creates the captions, and exports the video. The two finished episodes show how the same program can handle different stories.
+Revista em Movimento is a free ARCKHÉ AI kit for turning a story into a narrated vertical short with a comic-book look. You provide the illustrations and voice recordings, and the program animates the framing, creates the captions, and exports the video. The two finished episodes show how the same program can handle different stories.
 
 - [The Slowest Gunslinger in the West](guia/assets/eddie-devagar-v2.mp4) — Eddie Devagar faces a showdown at noon.
 - [The Last Train from Santa Poeira](guia/assets/ultimo-trem-v2.mp4) — Rosa needs to get the engineer's attention before the train goes by without stopping.
 
-GPT‑6.2 Astra in Codex wrote the video assembly engine. The examples use illustrations from Codex ImageGen and locally generated narration from inemavox. You can render them with the files included in the kit.
+GPT‑6.2 Astra in Codex wrote the video assembly engine. The examples use illustrations from Codex ImageGen and locally generated narration from arckhevox. You can render them with the files included in the kit.
 
 ## The process from start to finish
 

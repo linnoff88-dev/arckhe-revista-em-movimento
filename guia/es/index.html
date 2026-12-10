@@ -1,16 +1,17 @@
 <!doctype html>
 <html lang="es">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cómic en Movimiento · INEMA.CLUB</title>
-<meta name="description" content="Cómic en Movimiento es un kit gratuito de INEMA para convertir una historia en un corto vertical narrado con la estética de un cómic. Tú aportas las ilustraciones y la voz, y el programa anima el encuadre, monta los subtítulos y exporta el video. Los dos episodios terminados muestran cómo el mismo programa sirve para contar historias distintas.">
+<title>Cómic en Movimiento · ARCKHÉ AI</title>
+<meta name="description" content="Cómic en Movimiento es un kit gratuito de ARCKHÉ AI para convertir una historia en un corto vertical narrado con la estética de un cómic. Tú aportas las ilustraciones y la voz, y el programa anima el encuadre, monta los subtítulos y exporta el video. Los dos episodios terminados muestran cómo el mismo programa sirve para contar historias distintas.">
 <meta property="og:title" content="Cómic en Movimiento">
-<meta property="og:image" content="https://inematds.github.io/revista-em-movimento/guia/assets/banner-es.jpg">
-<link rel="canonical" href="https://inematds.github.io/revista-em-movimento/guia/es/">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/revista-em-movimento/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/revista-em-movimento/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/revista-em-movimento/guia/es/">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-revista-em-movimento/guia/assets/../capa/capa.png">
+<link rel="canonical" href="https://linnoff88-dev.github.io/arckhe-revista-em-movimento/guia/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-revista-em-movimento/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-revista-em-movimento/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-revista-em-movimento/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
@@ -18,18 +19,18 @@
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
     --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
-    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
-    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    --fill:#6C67BD; --tinta:#0a0a14; --amb-t:#6C67BD; --amb:#6C67BD;
+    --link:#6C67BD; --foco:#6C67BD; --dica:#16161e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#6C67BD;
     color-scheme:dark;
   }
   body.light{
     --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --amb-t:#1a1a22; --amb:#6C67BD; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309; --azul:#0b63c4;
     --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
     color-scheme:light;
   }
@@ -40,7 +41,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
@@ -54,7 +55,7 @@
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
   .marca .logo{color:var(--amb-t)}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
   .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
   .lang{display:inline-flex;gap:2px}
@@ -67,11 +68,11 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
   .cta{display:flex;flex-wrap:wrap;gap:12px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -240,7 +241,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -297,22 +298,22 @@
 <body>
 <div class="topo"><div class="wrap">
   <span class="marca"><a class="logo" href="#top">🎞️ Cómic en Movimiento</a><span class="sep" aria-hidden="true">|</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a><span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a></span>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-revista-em-movimento" target="_blank" rel="noopener">ARCKHÉ AI</a><span class="sep" aria-hidden="true">-</span>
+    <a class="pro" href="https://arckhe.pro" target="_blank" rel="noopener">PRO</a></span>
   <nav class="menu"><a href="#video">Ver los cortos</a><a href="#passos">Cómo funciona</a><a href="#comecar">Abrir el kit</a></nav>
   <span class="lang"><a href="../">PT</a> <a href="../en/">EN</a> <a href="../es/" class="on" aria-current="page">ES</a></span>
 </div></div>
 <header class="hero" id="top"><div class="wrap">
   <div class="h-top"><h1><span class="marcao"><span class="nm">Cómic en Movimiento</span></span><span class="manchete"><span class="l">Ya tienes la historia.</span> <span class="l">Dibújala en viñetas.</span> <span class="l"><em>Dale vida a tu cómic.</em></span></span></h1>
   <p class="lead">Dale movimiento a tus cómics. Mira dos cortos narrados y usa el kit para montar el tuyo.</p></div>
-  <figure class="f2"><img src="../assets/banner-es.jpg" alt="Cómic en Movimiento" width="1400" height="788"></figure>
+  <figure class="f2"><img src="../assets/../capa/capa.png" alt="Cómic en Movimiento" width="1400" height="788"></figure>
   <div class="h-bot"><div class="cta"><a class="btn" href="#video">Ver los cortos</a>
   <a class="btn ghost" href="#comecar">Abrir el kit</a></div></div>
   <figure class="f1"><img src="../assets/hero.jpg" alt="" width="1120" height="700"></figure>
 </div></header>
 <main>
 <section id="resumo"><div class="wrap"><div class="col">
-  <p>Cómic en Movimiento es un kit gratuito de INEMA para convertir una historia en un corto vertical narrado con la estética de un cómic. Tú aportas las ilustraciones y la voz, y el programa anima el encuadre, monta los subtítulos y exporta el video. Los dos episodios terminados muestran cómo el mismo programa sirve para contar historias distintas.</p>
+  <p>Cómic en Movimiento es un kit gratuito de ARCKHÉ AI para convertir una historia en un corto vertical narrado con la estética de un cómic. Tú aportas las ilustraciones y la voz, y el programa anima el encuadre, monta los subtítulos y exporta el video. Los dos episodios terminados muestran cómo el mismo programa sirve para contar historias distintas.</p>
 </div></div></section>
 <section id="video"><div class="wrap">
   <h2>Mira los dos cortos</h2><p>Los cortos tienen audio y subtítulos en portugués.</p>
@@ -326,7 +327,7 @@
 <article class="pub"><h3>Escribes cuentos cortos</h3><p>Divide una historia en acciones que quepan en la pantalla de un celular.</p></article>
 <article class="pub"><h3>Creas videos</h3><p>Reutiliza el montaje y cambia la historia, las imágenes y la voz.</p></article></div></div></section>
 <section id="passos"><div class="wrap">
-  <figure class="largo topo-sec"><img src="../assets/banner-grade-es.jpg" alt="De la historia al corto" width="1400" height="788" loading="lazy"></figure>
+  <figure class="largo topo-sec"><img src="../assets/../capa/capa.png" alt="De la historia al corto" width="1400" height="788" loading="lazy"></figure>
   <h2>De la historia al corto</h2><div class="passos"><article class="passo"><header><span class="n">1</span><h3>Divide la historia</h3></header><p>Decide qué cambia en cada viñeta. Empieza con un conflicto y deja la resolución para el final.</p></article>
 <article class="passo"><header><span class="n">2</span><h3>Prepara las ilustraciones y la voz</h3></header><p>Prepara una imagen por viñeta y graba la frase que acompaña esa acción.</p></article>
 <article class="passo"><header><span class="n">3</span><h3>Monta y revisa</h3></header><p>El programa acerca la cámara, sincroniza la narración y exporta el archivo de video. Míralo para comprobar si cada corte ayuda a entender la historia.</p></article></div>
@@ -338,22 +339,22 @@
 <article class="bloco"><h3>Da tiempo para leer</h3><p>Reserva los globos para las frases cortas de diálogo. El texto del narrador va en el margen y acompaña la voz.</p></article></div></div></section>
 <section id="precisa"><div class="wrap"><h2>Lo que necesitas</h2><p>Para ver los cortos, solo necesitas un navegador. Para montar tu propio corto, usa una computadora con Python, Pillow (para componer las imágenes) y FFmpeg (para exportar el video). El kit se probó en Linux y se ejecuta localmente.</p></div></section>
 <section id="comecar"><div class="wrap"><div class="col"><h2>Empieza con un episodio terminado</h2>
-  <p>Descarga el ZIP desde <a href="https://github.com/inematds/revista-em-movimento">GitHub</a> en Code → Download ZIP. Extráelo y abre la carpeta revista-em-movimento en Codex.</p>
+  <p>Descarga el ZIP desde <a href="https://github.com/linnoff88-dev/arckhe-revista-em-movimento">GitHub</a> en Code → Download ZIP. Extráelo y abre la carpeta revista-em-movimento en Codex.</p>
   <div class="pedido"><pre id="pedidoTxt" tabindex="0">Abre el kit Cómic en Movimiento y usa GPT-6.2 Astra en Codex. Lee el README, renderiza uno de los episodios y úsalo como modelo para esta historia: [tu idea]. Primero, muestra la secuencia de viñetas con una frase por viñeta e indica en qué debe centrarse la cámara. Después, usa mis imágenes y mi narración para montar el MP4.</pre>
   <button class="btn ghost" id="copiar" type="button"><span id="copiarTxt">Copiar la instrucción</span></button>
   <span id="aviso" role="status"></span></div>
-  <div class="tresv"><a href="../../README.es.md">Abrir el kit</a>
-  <a href="../../PLAYBOOK.es.md">Construir desde cero</a></div>
+  <div class="tresv"><a href="https://github.com/linnoff88-dev/arckhe-revista-em-movimento/blob/main/README.es.md" target="_blank" rel="noopener">Abrir el kit</a>
+  <a href="https://github.com/linnoff88-dev/arckhe-revista-em-movimento/blob/main/PLAYBOOK.es.md" target="_blank" rel="noopener">Construir desde cero</a></div>
 </div></div></section>
 <section id="perguntas"><div class="wrap"><div class="col"><h2>Preguntas antes de empezar</h2>
   <div class="faq"><details><summary>¿Puedo usar mi propia voz?</summary><p>Sí. Coloca la grabación de cada escena junto a su imagen e indica en el episodio dónde están ambos archivos.</p></details>
 <details><summary>¿Astra dibuja el video por sí solo?</summary><p>Astra ayuda a escribir la secuencia y programó el montaje. Tú aportas las ilustraciones y las grabaciones como archivos. El renderizado se hace en tu computadora.</p></details></div></div></div></section>
-<section class="fecho"><div class="wrap"><h2>¿Cuál de tus historias podría convertirse en un cómic animado?</h2><p>Gratis en inema.club, directamente en tu navegador.</p>
+<section class="fecho"><div class="wrap"><h2>¿Cuál de tus historias podría convertirse en un cómic animado?</h2><p>Gratis en https://linnoff88-dev.github.io/arckhe-revista-em-movimento, directamente en tu navegador.</p>
   <div class="cta"><a class="btn" href="#video">Ver los cortos</a></div>
 </div></section>
 </main>
-<footer><div class="wrap"><nav><span>Cómic en Movimiento</span><a class="inema" href="https://inema.club">INEMA.CLUB</a>
-  <a href="https://github.com/inematds/revista-em-movimento">GitHub</a></nav>
+<footer><div class="wrap"><nav><span>Cómic en Movimiento</span><a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-revista-em-movimento">ARCKHÉ AI</a>
+  <a href="https://github.com/linnoff88-dev/arckhe-revista-em-movimento">GitHub</a></nav>
   <button class="tema" id="tema" type="button">Tema claro</button>
 </div></footer>
 <script>

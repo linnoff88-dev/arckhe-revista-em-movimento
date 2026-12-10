@@ -1,9 +1,76 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8">
-<meta http-equiv="refresh" content="0; url=guia/">
-<title>Revista em Movimento</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>arckhe-revista-em-movimento — ARCKHÉ AI</title>
+<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-revista-em-movimento/capa/favicon.ico" type="image/x-icon">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}
+.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0%,#0a0a14 70%);padding:3rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}
+.hero h1{font-size:2.3rem;background:linear-gradient(135deg,#6C67BD,#697B93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:#AA85B1;margin:1rem auto;max-width:700px}
+.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}
+.nav a{color:#697B93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}
+.nav a:hover{border-color:#6C67BD;color:#6C67BD}
+.wrap{max-width:860px;margin:0 auto;padding:2rem 1.5rem}
+.wrap h2{color:#6C67BD;font-size:1.3rem;margin:1.8rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}
+.wrap h3{color:#AA85B1;font-size:1.05rem;margin:1rem 0 .5rem}
+.wrap p{margin:.8rem 0}
+.wrap strong{color:#AA85B1}
+.wrap a{color:#697B93}
+.wrap ul,.wrap ol{margin:.8rem 0 .8rem 1.3rem}
+.wrap li{margin:.4rem 0}
+pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}
+code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#AA85B1;font-size:.9em}
+table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}
+th{background:#14141f;color:#6C67BD;text-align:left;padding:.6rem;border:1px solid #26263a}
+td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}
+img{max-width:100%;height:auto;border-radius:8px;margin:1rem 0}
+.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}
+.rodape a{color:#697B93}
+</style>
 </head>
-<body><a href="guia/">Abrir o guia Revista em Movimento</a></body>
+<body>
+<div class="hero"><h1>arckhe-revista-em-movimento</h1><p>Revista em Movimento é um kit grátis do ARCKHÉ AI para transformar uma história em um curta vertical narrado, com aparência de revista em quadrinhos. Você fornece as ilustrações e a voz, e o programa anima o enquadram...</p></div>
+<div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-revista-em-movimento/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-revista-em-movimento/guia/">Guia</a></div>
+<div class="wrap">
+<h1>Revista em Movimento</h1>
+<p>!<a href="capa/capa.png">Revista em Movimento</a></p>
+<p><a href="https://github.com/linnoff88-dev/arckhe-revista-em-movimento/blob/main/README.en.md" target="_blank" rel="noopener">English</a> · <a href="https://github.com/linnoff88-dev/arckhe-revista-em-movimento/blob/main/README.es.md" target="_blank" rel="noopener">Español</a> · <a href="guia/index.html">Guia e curtas</a> · <a href="https://github.com/linnoff88-dev/arckhe-revista-em-movimento/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">Playbook</a></p>
+<h2>O que é</h2>
+<p>Revista em Movimento é um kit grátis do ARCKHÉ AI para transformar uma história em um curta vertical narrado, com aparência de revista em quadrinhos. Você fornece as ilustrações e a voz, e o programa anima o enquadramento, monta as legendas e exporta o vídeo. Os dois episódios prontos mostram como o mesmo programa serve para histórias diferentes.</p>
+<ul>
+<li><a href="guia/assets/eddie-devagar-v2.mp4">O pistoleiro mais lento do Oeste</a> — Eddie Devagar e um duelo ao meio-dia.</li>
+<li><a href="guia/assets/ultimo-trem-v2.mp4">O último trem de Santa Poeira</a> — Rosa precisa chamar a atenção do maquinista antes que o trem passe direto.</li>
+</ul>
+<p>O GPT‑6.2 Astra, no Codex, escreveu o motor de montagem. Os exemplos usam ilustrações do Codex ImageGen e narração local do arckhevox. O render funciona com os arquivos incluídos no kit.</p>
+<h2>O processo, do início ao fim</h2>
+<p>1. 🧠 Divida a história em quadros. Escolha uma ação ou revelação por quadro. Peça a ajuda do Astra com o modelo de pedido em <a href="https://github.com/linnoff88-dev/arckhe-revista-em-movimento/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">PLAYBOOK.md</a>.</p>
+<p>2. 🧠 Separe um JPEG por cena. Grave um arquivo de voz por cena e coloque os dois junto do manifesto, o arquivo JSON que descreve o episódio.</p>
+<p>3. ⚙️ Valide e componha uma folha de amostras. Confira onde a câmera corta a arte e onde cai o balão.</p>
+<p>4. ⚙️ Renderize o curta e confira a narração e as margens no celular.</p>
+<h2>Instalação técnica</h2>
+<p>Testado em Linux com Python 3.12, Pillow 10.2 e FFmpeg 6.1. Use Python 3.10 ou superior e FFmpeg com libx264 acessível pelo terminal.</p>
+<pre>
+python3 -m venv .venv
+. .venv/bin/activate
+python -m pip install -r requirements.txt
+ffmpeg -version
+</pre>
+<p>Os comandos abaixo rodam a partir da raiz do repositório.</p>
+<pre>
+python motor.py episodios/eddie-devagar-v2/episodio.json --check
+python motor.py episodios/eddie-devagar-v2/episodio.json --size 540 --sheet saida/eddie-folha.jpg
+python motor.py episodios/eddie-devagar-v2/episodio.json --out saida/eddie-devagar.mp4
+python motor.py episodios/ultimo-trem-v2/episodio.json --out saida/ultimo-trem.mp4
+</pre>
+<p>O padrão é 1080 × 1920, com 24 quadros por segundo. Use <code>--size 540</code> para uma prévia mais leve. O motor preserva falas que ultrapassam a duração pedida. A folha mostra o primeiro e o último quadro de cada cena.</p>
+<h2>Adaptar um episódio</h2>
+<p>Copie uma pasta de <code>episodios/</code>. Troque as imagens e as falas e edite o <code>episodio.json</code>. <code>segundos</code> é a duração mínima. <code>camera</code> opcional recebe <code>[x,y]</code> de 0 a 1, a partir do canto superior esquerdo. <code>balao</code> é opcional e aceita <code>balao_lado</code> e <code>balao_y</code>. Omitir <code>voz</code> produz uma cena silenciosa.</p>
+<p>Na edição revisada, a transcrição narrada está no arquivo <code>narracao.txt</code> de cada episódio. Use <code>balao_em</code> para marcar, em segundos a partir do início da cena, quando uma fala aparece no balão. O botão CC dos players abre a legenda integral.</p>
+</div>
+<div class="rodape">ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-revista-em-movimento">arckhe-revista-em-movimento</a></div>
+</body>
 </html>
