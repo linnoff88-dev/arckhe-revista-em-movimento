@@ -1,0 +1,95 @@
+{
+  "titulo": "O segredo de Eddie Devagar",
+  "edicao": "01",
+  "cor": "#A63828",
+  "cenas": [
+    {
+      "arte": "../eddie-devagar/01.jpg",
+      "voz": "01.wav",
+      "texto": "Eddie nunca começava o duelo.",
+      "segundos": 5.208292
+    },
+    {
+      "arte": "../eddie-devagar/02.jpg",
+      "voz": "02.wav",
+      "texto": "Meio-dia. A rua era só de vocês dois.",
+      "segundos": 4.583292
+    },
+    {
+      "arte": "../eddie-devagar/02.jpg",
+      "voz": "03.wav",
+      "texto": "Um gesto de cortesia.",
+      "segundos": 4.708292,
+      "balao": "Depois de você.",
+      "balao_y": 0.48,
+      "balao_lado": "direita",
+      "camera": [
+        0.35,
+        0.45
+      ],
+      "balao_em": 2.96
+    },
+    {
+      "arte": "../eddie-devagar/03.jpg",
+      "voz": "04.wav",
+      "texto": "Você só viu a poeira de perto.",
+      "segundos": 4.583292
+    },
+    {
+      "arte": "../eddie-devagar/04.jpg",
+      "voz": "05.wav",
+      "texto": "Como Eddie ganhava todas?",
+      "segundos": 4.666625
+    },
+    {
+      "arte": "novo-01.jpg",
+      "voz": "06.wav",
+      "texto": "Mudavam os rostos. O fim era o mesmo.",
+      "segundos": 4.749958
+    },
+    {
+      "arte": "novo-02.jpg",
+      "voz": "07.wav",
+      "texto": "Até que alguém reparou no olhar.",
+      "segundos": 4.083292
+    },
+    {
+      "arte": "novo-03.jpg",
+      "voz": "08.wav",
+      "texto": "Eddie só tinha olhos para a mão.",
+      "segundos": 2.874958
+    },
+    {
+      "arte": "../eddie-devagar/05.jpg",
+      "voz": "09.wav",
+      "texto": "A beirada da mesa.",
+      "segundos": 3.166625
+    },
+    {
+      "arte": "novo-04.jpg",
+      "voz": "10.wav",
+      "texto": "Sua mão chegou antes do susto.",
+      "segundos": 3.958292
+    },
+    {
+      "arte": "../eddie-devagar/06.jpg",
+      "voz": "11.wav",
+      "texto": "A decisão custou um instante.",
+      "segundos": 5.916625
+    },
+    {
+      "arte": "../eddie-devagar/02.jpg",
+      "voz": "12.wav",
+      "texto": "A mesma frase. Outro sentido.",
+      "segundos": 3.874958,
+      "balao": "Depois de você.",
+      "balao_y": 0.48,
+      "balao_lado": "direita",
+      "camera": [
+        0.38,
+        0.46
+      ],
+      "balao_em": 1.7
+    }
+  ]
+}

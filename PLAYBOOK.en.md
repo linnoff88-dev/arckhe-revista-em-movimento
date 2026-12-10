@@ -16,8 +16,8 @@ The example was put together on Linux with Python 3.12, Pillow 10.2, and FFmpeg 
 |---|---|
 | `motor.py` | Reads the scenes, animates the framing, assembles the spoken lines, and exports the video |
 | `requirements.txt` | Dependency for video assembly |
-| `episodios/eddie-devagar/` | First episode, with its manifest, artwork, and voice recordings |
-| `episodios/ultimo-trem/` | Second episode, in the same format |
+| `episodios/eddie-devagar-v2/` | First episode, with its manifest, artwork, and voice recordings |
+| `episodios/ultimo-trem-v2/` | Second episode, in the same format |
 | `guia/` | Guide in three languages and finished shorts to watch |
 
 ## 1. Run the example
@@ -31,7 +31,7 @@ python3 -m venv .venv
 . .venv/bin/activate
 python -m pip install -r requirements.txt
 mkdir -p saida
-python3 motor.py episodios/eddie-devagar/episodio.json --check
+python3 motor.py episodios/eddie-devagar-v2/episodio.json --check
 ```
 
 The validation should report six scenes and display the message `entradas válidas`.
@@ -74,10 +74,10 @@ python3 motor.py episodios/minha-historia/episodio.json --check
 ⚙️ Review the images at the start and end of each scene.
 
 ```bash
-python3 motor.py episodios/ultimo-trem/episodio.json --size 540 --sheet saida/trem-folha.jpg
+python3 motor.py episodios/ultimo-trem-v2/episodio.json --size 540 --sheet saida/trem-folha.jpg
 ```
 
-To check your own short, replace `ultimo-trem` with `minha-historia` in the manifest path.
+To check your own short, replace `ultimo-trem-v2` with `minha-historia` in the manifest path.
 
 If a speech bubble covers a face, move it in the manifest and generate a new contact sheet. If the text only fits at a small font size, cut a few words and generate the sheet again.
 
@@ -86,11 +86,11 @@ If a speech bubble covers a face, move it in the manifest and generate a new con
 ⚙️ Render the video and inspect its file properties.
 
 ```bash
-python3 motor.py episodios/ultimo-trem/episodio.json --out saida/ultimo-trem.mp4
+python3 motor.py episodios/ultimo-trem-v2/episodio.json --out saida/ultimo-trem.mp4
 ffprobe -v error -show_entries stream=codec_name,width,height saida/ultimo-trem.mp4
 ```
 
-To export your own short, replace `ultimo-trem` with `minha-historia` in the example paths.
+To export your own short, replace `ultimo-trem-v2` with `minha-historia` in the example paths.
 
 The file contains 1080 × 1920 H.264 video and AAC audio. Watch it on your phone and check the order of events, the speech bubbles, and the end of each spoken line.
 

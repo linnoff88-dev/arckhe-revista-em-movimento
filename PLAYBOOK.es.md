@@ -16,8 +16,8 @@ El ejemplo se montó en Linux con Python 3.12, Pillow 10.2 y FFmpeg 6.1. El mont
 |---|---|
 | `motor.py` | Lee las escenas, anima el encuadre, monta las intervenciones de voz y exporta el vídeo |
 | `requirements.txt` | Dependencia para el montaje |
-| `episodios/eddie-devagar/` | Primer episodio, con su manifiesto, ilustraciones y grabaciones de voz |
-| `episodios/ultimo-trem/` | Segundo episodio, con el mismo formato |
+| `episodios/eddie-devagar-v2/` | Primer episodio, con su manifiesto, ilustraciones y grabaciones de voz |
+| `episodios/ultimo-trem-v2/` | Segundo episodio, con el mismo formato |
 | `guia/` | Guía en tres idiomas y cortos listos para ver |
 
 ## 1. Ejecuta el ejemplo
@@ -31,7 +31,7 @@ python3 -m venv .venv
 . .venv/bin/activate
 python -m pip install -r requirements.txt
 mkdir -p saida
-python3 motor.py episodios/eddie-devagar/episodio.json --check
+python3 motor.py episodios/eddie-devagar-v2/episodio.json --check
 ```
 
 La validación debe indicar que hay seis escenas y mostrar el mensaje `entradas válidas`.
@@ -74,10 +74,10 @@ python3 motor.py episodios/minha-historia/episodio.json --check
 ⚙️ Revisa las imágenes del principio y del final de cada escena.
 
 ```bash
-python3 motor.py episodios/ultimo-trem/episodio.json --size 540 --sheet saida/trem-folha.jpg
+python3 motor.py episodios/ultimo-trem-v2/episodio.json --size 540 --sheet saida/trem-folha.jpg
 ```
 
-Para revisar tu propio corto, sustituye `ultimo-trem` por `minha-historia` en la ruta del manifiesto.
+Para revisar tu propio corto, sustituye `ultimo-trem-v2` por `minha-historia` en la ruta del manifiesto.
 
 Si un bocadillo tapa una cara, cambia su posición en el manifiesto y genera otra hoja. Si el texto solo cabe con letra pequeña, recorta algunas palabras y vuelve a generar la hoja.
 
@@ -86,11 +86,11 @@ Si un bocadillo tapa una cara, cambia su posición en el manifiesto y genera otr
 ⚙️ Renderiza el vídeo y consulta los datos del archivo.
 
 ```bash
-python3 motor.py episodios/ultimo-trem/episodio.json --out saida/ultimo-trem.mp4
+python3 motor.py episodios/ultimo-trem-v2/episodio.json --out saida/ultimo-trem.mp4
 ffprobe -v error -show_entries stream=codec_name,width,height saida/ultimo-trem.mp4
 ```
 
-Para exportar tu corto, sustituye `ultimo-trem` por `minha-historia` en las rutas del ejemplo.
+Para exportar tu corto, sustituye `ultimo-trem-v2` por `minha-historia` en las rutas del ejemplo.
 
 El archivo contiene vídeo H.264 de 1080 × 1920 y audio AAC. Velo en el móvil y comprueba el orden de las acciones, los bocadillos y el final de cada intervención.
 

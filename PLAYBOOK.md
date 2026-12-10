@@ -16,8 +16,8 @@ O exemplo foi montado em Linux com Python 3.12, Pillow 10.2 e FFmpeg 6.1. A mont
 |---|---|
 | `motor.py` | Lê as cenas, anima o enquadramento, compõe as falas e exporta o vídeo |
 | `requirements.txt` | Dependência de composição |
-| `episodios/eddie-devagar/` | Primeiro episódio, com manifesto, arte e voz |
-| `episodios/ultimo-trem/` | Segundo episódio, com o mesmo formato |
+| `episodios/eddie-devagar-v2/` | Primeiro episódio, com manifesto, arte e voz |
+| `episodios/ultimo-trem-v2/` | Segundo episódio, com o mesmo formato |
 | `guia/` | Guia em três idiomas e os curtas prontos para assistir |
 
 ## 1. Faça o exemplo rodar
@@ -31,7 +31,7 @@ python3 -m venv .venv
 . .venv/bin/activate
 python -m pip install -r requirements.txt
 mkdir -p saida
-python3 motor.py episodios/eddie-devagar/episodio.json --check
+python3 motor.py episodios/eddie-devagar-v2/episodio.json --check
 ```
 
 A validação deve mostrar seis cenas e a mensagem `entradas válidas`.
@@ -74,10 +74,10 @@ python3 motor.py episodios/minha-historia/episodio.json --check
 ⚙️ Veja as imagens no começo e no fim de cada cena.
 
 ```bash
-python3 motor.py episodios/ultimo-trem/episodio.json --size 540 --sheet saida/trem-folha.jpg
+python3 motor.py episodios/ultimo-trem-v2/episodio.json --size 540 --sheet saida/trem-folha.jpg
 ```
 
-Para conferir seu próprio curta, troque `ultimo-trem` por `minha-historia` no caminho do manifesto.
+Para conferir seu próprio curta, troque `ultimo-trem-v2` por `minha-historia` no caminho do manifesto.
 
 Se o balão cobrir um rosto, mude a posição no manifesto e gere outra folha. Se o texto couber só com letra pequena, corte palavras e gere novamente.
 
@@ -86,11 +86,11 @@ Se o balão cobrir um rosto, mude a posição no manifesto e gere outra folha. S
 ⚙️ Renderize e leia os dados do vídeo.
 
 ```bash
-python3 motor.py episodios/ultimo-trem/episodio.json --out saida/ultimo-trem.mp4
+python3 motor.py episodios/ultimo-trem-v2/episodio.json --out saida/ultimo-trem.mp4
 ffprobe -v error -show_entries stream=codec_name,width,height saida/ultimo-trem.mp4
 ```
 
-Para exportar seu curta, troque `ultimo-trem` por `minha-historia` nos caminhos do exemplo.
+Para exportar seu curta, troque `ultimo-trem-v2` por `minha-historia` nos caminhos do exemplo.
 
 O arquivo tem vídeo H.264 de 1080 × 1920 e áudio AAC. Assista no celular e confira a ordem das ações, os balões e o fim de cada fala.
 

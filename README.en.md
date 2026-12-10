@@ -8,8 +8,8 @@
 
 Revista em Movimento is a free INEMA kit for turning a story into a narrated vertical short with a comic-book look. You provide the illustrations and voice recordings, and the program animates the framing, creates the captions, and exports the video. The two finished episodes show how the same program can handle different stories.
 
-- [The Slowest Gunslinger in the West](guia/assets/eddie-devagar.mp4) — Eddie Devagar faces a showdown at noon.
-- [The Last Train from Santa Poeira](guia/assets/ultimo-trem.mp4) — Rosa needs to get the engineer's attention before the train goes by without stopping.
+- [The Slowest Gunslinger in the West](guia/assets/eddie-devagar-v2.mp4) — Eddie Devagar faces a showdown at noon.
+- [The Last Train from Santa Poeira](guia/assets/ultimo-trem-v2.mp4) — Rosa needs to get the engineer's attention before the train goes by without stopping.
 
 GPT‑6.2 Astra in Codex wrote the video assembly engine. The examples use illustrations from Codex ImageGen and locally generated narration from inemavox. You can render them with the files included in the kit.
 
@@ -34,10 +34,10 @@ ffmpeg -version
 Run the following commands from the repository root.
 
 ```bash
-python motor.py episodios/eddie-devagar/episodio.json --check
-python motor.py episodios/eddie-devagar/episodio.json --size 540 --sheet saida/eddie-folha.jpg
-python motor.py episodios/eddie-devagar/episodio.json --out saida/eddie-devagar.mp4
-python motor.py episodios/ultimo-trem/episodio.json --out saida/ultimo-trem.mp4
+python motor.py episodios/eddie-devagar-v2/episodio.json --check
+python motor.py episodios/eddie-devagar-v2/episodio.json --size 540 --sheet saida/eddie-folha.jpg
+python motor.py episodios/eddie-devagar-v2/episodio.json --out saida/eddie-devagar.mp4
+python motor.py episodios/ultimo-trem-v2/episodio.json --out saida/ultimo-trem.mp4
 ```
 
 The default is 1080 × 1920 at 24 frames per second. Use `--size 540` for a lower-resolution preview. The engine extends a scene when a voice recording runs longer than the requested duration. The contact sheet shows the first and last frame of each scene.
@@ -45,3 +45,5 @@ The default is 1080 × 1920 at 24 frames per second. Use `--size 540` for a lowe
 ## Adapt an episode
 
 Copy a folder from `episodios/`. Replace the images and voice recordings, then edit `episodio.json`. `segundos` sets the minimum duration. The optional `camera` field takes `[x,y]` coordinates from 0 to 1, measured from the top-left corner. `balao` is optional, and you can set its position with `balao_lado` and `balao_y`. Omit `voz` to make the scene silent.
+
+The revised editions include the full narration in each episode's `narracao.txt`. Use `balao_em` to set when a speech bubble appears, in seconds from the start of the scene. The guide's CC menu offers full captions in Portuguese.

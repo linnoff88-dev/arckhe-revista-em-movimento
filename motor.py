@@ -68,6 +68,7 @@ class Scene:
     frames: int
     text: str
     bubble: str
+    bubble_start: int
     side: str
     y: float
     focus: tuple
@@ -76,7 +77,7 @@ class Scene:
 
 def read_scene(data, root):
     fields(data, ("arte", "segundos", "texto"),
-           ("voz", "balao", "balao_y", "balao_lado", "camera"))
+           ("voz", "balao", "balao_em", "balao_y", "balao_lado", "camera"))
     art = asset(root, data["arte"], "arte")
     with Image.open(art) as im:
         if im.format != "JPEG":
@@ -92,8 +93,10 @@ def read_scene(data, root):
     side = data.get("balao_lado", "esquerda" if focus[0] >= .5 else "direita")
     if side not in ("esquerda", "direita"):
         raise ValueError("balao_lado exige esquerda ou direita")
+    bubble_start = number(data.get("balao_em", 0), "balao_em", 0, seconds)
     return Scene(art, math.ceil(seconds * FPS), string(data["texto"], "texto"),
                  string(data["balao"], "balao") if "balao" in data else "",
+                 math.ceil(bubble_start * FPS),
                  side, number(data.get("balao_y", .09), "balao_y", 0, 1), focus,
                  asset(root, data["voz"], "voz") if "voz" in data else None)
 
@@ -235,7 +238,7 @@ class Page:
         panel = self.art.resize((pw, ph), Image.Resampling.BILINEAR, box=(x, y, x+cw, y+ch))
         page = self.base.copy()
         page.paste(panel, (self.x, self.y))
-        if self.patch:
+        if self.patch and i >= self.scene.bubble_start:
             patch, pos = self.patch
             page.paste(patch, pos, patch)
         return page

@@ -281,6 +281,18 @@
 #resultado-verificador:empty,#resultado-verificador strong:empty,#resultado-verificador p:empty{display:none}
 #resultado-verificador p{white-space:pre-wrap;margin:6px 0 0}
 </style>
+<style>
+  .story-demo{display:grid;gap:18px;margin-top:22px}
+  .story-demo figure{margin:0}
+  .story-demo img{width:100%;height:auto;display:block;aspect-ratio:4/5;object-fit:cover;border-radius:10px}
+  .story-demo figure>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+  .story-demo img[aria-current="true"]{outline:2px solid var(--link);outline-offset:-2px}
+  .story-demo figcaption{margin:.7rem 0;min-height:1.5em}
+  .story-demo .bloco{display:grid;grid-template-columns:minmax(0,340px) 1fr;align-items:start;gap:20px}
+  .story-compare{width:100%;border-collapse:collapse;margin-top:22px;text-align:left}
+  .story-compare td,.story-compare th{border-bottom:1px solid var(--line);padding:.65em}
+  @media(max-width:600px){.story-demo .bloco{grid-template-columns:1fr}.story-compare{font-size:.83rem}}
+</style>
 </head>
 <body>
 <div class="topo"><div class="wrap">
@@ -306,8 +318,8 @@
   <h2>Mira los dos cortos</h2><p>Los cortos tienen audio y subtítulos en portugués.</p>
   <!-- VIDEO: entra o explicavideo do projeto quando publicado -->
   <div class="videos">
-  <figure class="short" id="eddie-devagar"><video controls playsinline preload="none" width="540" height="960" style="width:min(100%,320px);height:auto;display:block;margin:auto" poster="../assets/eddie-devagar.jpg" aria-label="El pistolero más lento del Oeste"><source src="../assets/eddie-devagar.mp4" type="video/mp4"><source src="../assets/eddie-devagar.webm" type="video/webm"></video><figcaption>El pistolero más lento del Oeste</figcaption></figure>
-<figure class="short" id="ultimo-trem"><video controls playsinline preload="none" width="540" height="960" style="width:min(100%,320px);height:auto;display:block;margin:auto" poster="../assets/ultimo-trem.jpg" aria-label="El último tren de Santa Poeira"><source src="../assets/ultimo-trem.mp4" type="video/mp4"><source src="../assets/ultimo-trem.webm" type="video/webm"></video><figcaption>El último tren de Santa Poeira</figcaption></figure>
+  <figure class="short" id="eddie-devagar"><video controls playsinline preload="none" width="540" height="960" style="width:min(100%,320px);height:auto;display:block;margin:auto" poster="../assets/eddie-devagar-v2.jpg" aria-label="El pistolero más lento del Oeste"><source src="../assets/eddie-devagar-v2.mp4" type="video/mp4"><source src="../assets/eddie-devagar-v2.webm" type="video/webm"><track kind="captions" src="../assets/eddie-devagar-v2.vtt" srclang="pt-BR" label="Português"></video><figcaption>El pistolero más lento del Oeste</figcaption></figure>
+<figure class="short" id="ultimo-trem"><video controls playsinline preload="none" width="540" height="960" style="width:min(100%,320px);height:auto;display:block;margin:auto" poster="../assets/ultimo-trem-v2.jpg" aria-label="El último tren de Santa Poeira"><source src="../assets/ultimo-trem-v2.mp4" type="video/mp4"><source src="../assets/ultimo-trem-v2.webm" type="video/webm"><track kind="captions" src="../assets/ultimo-trem-v2.vtt" srclang="pt-BR" label="Português"></video><figcaption>El último tren de Santa Poeira</figcaption></figure>
   </div>
 </div></section>
 <section id="quem"><div class="wrap"><h2>Es para ti si…</h2><div class="publicos"><article class="pub"><h3>Dibujas cómics</h3><p>Mira cómo la cámara puede guiar la mirada sin ocultar tus ilustraciones.</p></article>
@@ -319,6 +331,9 @@
 <article class="passo"><header><span class="n">2</span><h3>Prepara las ilustraciones y la voz</h3></header><p>Prepara una imagen por viñeta y graba la frase que acompaña esa acción.</p></article>
 <article class="passo"><header><span class="n">3</span><h3>Monta y revisa</h3></header><p>El programa acerca la cámara, sincroniza la narración y exporta el archivo de video. Míralo para comprobar si cada corte ayuda a entender la historia.</p></article></div>
 </div></section>
+<section id="partes"><div class="wrap"><h2>Cómo se prepara el giro en las viñetas</h2><p>Mira cómo el orden de las imágenes prepara el final de cada corto.</p><div class="story-demo">
+<article class="bloco"><figure><div><img src="../../episodios/eddie-devagar-v2/novo-02.jpg" alt="La mirada de Eddie" width="444" height="558" loading="lazy"><img src="../../episodios/eddie-devagar-v2/novo-03.jpg" alt="La mano del rival" width="444" height="558" loading="lazy"><img src="../../episodios/eddie-devagar-v2/novo-04.jpg" alt="El móvil ya en la mano" width="444" height="558" loading="lazy"></div><figcaption>La mirada de Eddie</figcaption><button class="btn ghost" type="button" data-play="Repetir" data-pause="Pausar">Repetir</button></figure><div><h3>Eddie el Lento</h3><p>La mirada de Eddie parece un detalle. El móvil muestra cómo el cuerpo reacciona antes de que te des cuenta de lo que pasó.</p></div></article>
+<article class="bloco"><figure><div><img src="../../episodios/ultimo-trem-v2/novo-05.jpg" alt="Nina guarda un sitio" width="444" height="558" loading="lazy"><img src="../../episodios/ultimo-trem-v2/novo-06.jpg" alt="El tren pasa junto a Rosa" width="444" height="558" loading="lazy"><img src="../../episodios/ultimo-trem/06.jpg" alt="Nina abraza a su padre" width="444" height="558" loading="lazy"></div><figcaption>Nina guarda un sitio</figcaption><button class="btn ghost" type="button" data-play="Repetir" data-pause="Pausar">Repetir</button></figure><div><h3>El último tren</h3><p>La niña que espera le da a Rosa un motivo para correr. Cuando pasa el tren, por un instante parece que Rosa llegó tarde.</p></div></article></div><table class="story-compare"><thead><tr><th scope="col">Corto</th><th scope="col">Lo que ves primero</th><th scope="col">Lo que cambia al final</th></tr></thead><tbody><tr><th scope="row">Eddie el Lento</th><td>Eddie mira la mano de su rival.</td><td>El móvil que cae le da sentido a la pista.</td></tr><tr><th scope="row">El último tren</th><td>Nina guarda un sitio para su padre.</td><td>El banco queda vacío cuando ella corre a abrazarlo.</td></tr></tbody></table></div></section>
 <section id="importantes"><div class="wrap"><h2>Lo que hace que la historia funcione</h2><div class="dupla"><article class="bloco"><h3>Deja que el escenario ayude a contar la historia</h3><p>Empieza con un plano general. Acerca la cámara cuando una expresión o un objeto sea importante.</p></article>
 <article class="bloco"><h3>Da tiempo para leer</h3><p>Reserva los globos para las frases cortas de diálogo. El texto del narrador va en el margen y acompaña la voz.</p></article></div></div></section>
 <section id="precisa"><div class="wrap"><h2>Lo que necesitas</h2><p>Para ver los cortos, solo necesitas un navegador. Para montar tu propio corto, usa una computadora con Python, Pillow (para componer las imágenes) y FFmpeg (para exportar el video). El kit se probó en Linux y se ejecuta localmente.</p></div></section>
@@ -375,6 +390,49 @@ var T={"temaClaro": "Tema claro", "temaEscuro": "Tema oscuro", "copiado": "Copia
       setTimeout(fim(falhou),1500);
     }else{ falhou(); }
   });
+})();
+</script>
+<script>
+(() => {
+  const reduced = matchMedia("(prefers-reduced-motion: reduce)");
+  for (const figure of document.querySelectorAll(".story-demo figure")) {
+    const frames = [...figure.querySelectorAll("img")];
+    const caption = figure.querySelector("figcaption");
+    const toggle = figure.querySelector("button");
+    let running = !reduced.matches;
+    let onscreen = false;
+    let id = 0;
+    let start = null;
+    let selected = 0;
+    function show(index) {
+      frames[selected].removeAttribute("aria-current");
+      selected = index;
+      frames[selected].setAttribute("aria-current", "true");
+      caption.textContent = frames[selected].alt;
+    }
+    function tick(time) {
+      start ??= time;
+      const index = Math.floor((time - start) / 1400) % frames.length;
+      if (index !== selected) show(index);
+      id = requestAnimationFrame(tick);
+    }
+    function sync() {
+      cancelAnimationFrame(id);
+      toggle.textContent = running ? toggle.dataset.pause : toggle.dataset.play;
+      if (running && onscreen) id = requestAnimationFrame(tick);
+    }
+    toggle.addEventListener("click", () => {
+      running = !running;
+      if (running) { start = null; show(0); }
+      sync();
+    });
+    new IntersectionObserver(([entry]) => {
+      onscreen = entry.isIntersecting;
+      sync();
+    }).observe(figure);
+    show(0);
+    sync();
+  }
 })();
 </script>
 </body>

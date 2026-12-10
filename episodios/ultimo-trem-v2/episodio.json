@@ -1,0 +1,65 @@
+{
+  "titulo": "O último trem de Santa Poeira",
+  "edicao": "02",
+  "cor": "#283656",
+  "cenas": [
+    {
+      "arte": "novo-05.jpg",
+      "voz": "01.wav",
+      "texto": "O último trem não ia parar.",
+      "segundos": 4.916625
+    },
+    {
+      "arte": "../ultimo-trem/01.jpg",
+      "voz": "02.wav",
+      "texto": "O relógio tinha parado.",
+      "segundos": 5.833292
+    },
+    {
+      "arte": "../ultimo-trem/02.jpg",
+      "voz": "03.wav",
+      "texto": "Da oficina, Rosa ouviu um apito.",
+      "segundos": 5.624958
+    },
+    {
+      "arte": "../ultimo-trem/03.jpg",
+      "voz": "04.wav",
+      "texto": "O banco ainda tinha um lugar vazio.",
+      "segundos": 4.583292
+    },
+    {
+      "arte": "../ultimo-trem/04.jpg",
+      "voz": "05.wav",
+      "texto": "O farol já enchia a rua.",
+      "segundos": 4.291625
+    },
+    {
+      "arte": "../ultimo-trem/05.jpg",
+      "voz": "06.wav",
+      "texto": "A locomotiva passou.",
+      "segundos": 4.916625
+    },
+    {
+      "arte": "novo-06.jpg",
+      "voz": "07.wav",
+      "texto": "Então vieram os freios.",
+      "segundos": 5.208292
+    },
+    {
+      "arte": "novo-07.jpg",
+      "voz": "08.wav",
+      "texto": "A última porta se abriu.",
+      "segundos": 4.583292
+    },
+    {
+      "arte": "../ultimo-trem/06.jpg",
+      "voz": "09.wav",
+      "texto": "O banco ficou vazio.",
+      "segundos": 4.499958,
+      "camera": [
+        0.78,
+        0.45
+      ]
+    }
+  ]
+}
